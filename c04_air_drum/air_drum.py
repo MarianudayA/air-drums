@@ -173,6 +173,7 @@ def main(argv=None) -> int:
             window = "Air Drum"
             if not args.selftest:
                 cv2.namedWindow(window, cv2.WINDOW_NORMAL)
+                cv2.resizeWindow(window, 1120, 630)
 
             rendered = 0
             while True:
